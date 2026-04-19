@@ -84,7 +84,8 @@ LinkedIn employs strict rate-limiting and bot-detection. This scraper utilizes:
 Create a `requirements.txt` file or install directly via pip:
 ```bash
 pip install selenium undetected-chromedriver fake-useragent
-
+```
+---
 
 ## ▶️ Usage
 
@@ -93,6 +94,7 @@ pip install selenium undetected-chromedriver fake-useragent
    ```python
    target_role = 'python automation engineer'
    target_location = 'India'
+   ```
 
 ## 📊 Data Fields Captured
 
@@ -114,6 +116,7 @@ For every successfully scraped job, the script extracts the following data point
 - **`job_function`**: The department or function (e.g., "Engineering", "Information Technology").
 - **`industries`**: The sector the company operates in (e.g., "Software Development").
 
+---
 ### Full Description
 - **`Description`**: The complete, raw text of the job description body, with all HTML tags cleanly stripped for readability.
 
